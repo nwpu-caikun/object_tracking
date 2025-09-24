@@ -25,7 +25,10 @@ tracker/
 ```bash
 pip install -r requirements.txt
 ```
-
+### 2. 3 测试视频获取链接
+通过网盘分享的文件：4K Road traffic video for object detection and tracking - free download now!.mp4
+链接: https://pan.baidu.com/s/1_ytfxQ3VeEzmDtUM0lt1Sg?pwd=i41s 提取码: i41s 
+--来自百度网盘超级会员v5的分享
 ## 3  使用说明
 
 ### 3.1. YouTube视频下载器 
@@ -257,6 +260,7 @@ missing_ids = all_ids - current_ids
      - 随后出现的检测框会被尝试与所有“结束的”短轨迹进行关联（使用运动和外貌信息）。
      - 如果关联成功，则恢复该轨迹；如果超过一定时间（如N帧）仍未关联成功，则彻底终止该轨迹。
    - **代表算法**：**SORT**、**DeepSORT** 等算法就是这种思想的典范，它们利用卡尔曼预测和Re-ID特征进行非常高效的数据关联。
+
 
 
 
